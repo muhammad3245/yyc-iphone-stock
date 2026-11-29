@@ -269,6 +269,15 @@
    "from": "tomorrow",
    "to": "stock",
    "quote": "Available Today"
+  },
+  {
+   "ts": "2026-11-29T03:38:26+00:00",
+   "store": "R301",
+   "storeName": "Apple Market Mall",
+   "label": "iPhone 18 Pro Max 256GB Glacier",
+   "from": "stock",
+   "to": "tomorrow",
+   "quote": "Available Tomorrow"
   }
  ],
  "windows": [
@@ -383,6 +392,14 @@
    "start": "2026-11-27T10:28:21+00:00",
    "end": "2026-11-28T02:08:48+00:00",
    "minutes": 940
+  },
+  {
+   "store": "R301",
+   "storeName": "Apple Market Mall",
+   "label": "iPhone 18 Pro Max 256GB Glacier",
+   "start": "2026-11-28T09:22:50+00:00",
+   "end": "2026-11-29T03:38:26+00:00",
+   "minutes": 1095
   }
  ]
 }
