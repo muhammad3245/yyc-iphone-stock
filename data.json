@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:29:51+00:00",
+ "updated": "2026-12-05T23:41:51+00:00",
  "ok": [
   "R209",
   "R301"
@@ -31,8 +31,8 @@
      "quote": "Available Today"
     },
     "R301": {
-     "display": "available",
-     "quote": "Available Today"
+     "display": "unavailable",
+     "quote": "Currently unavailable"
     }
    }
   }
@@ -40,7 +40,7 @@
  "freshAlerts": [],
  "lastStock": {
   "R209": "2026-12-04T18:09:58+00:00",
-  "R301": "2026-12-04T18:09:58+00:00"
+  "R301": "2026-12-05T23:41:51+00:00"
  },
  "history": {
   "events": [
@@ -385,6 +385,15 @@
     "from": "out",
     "to": "stock",
     "quote": "Available Today"
+   },
+   {
+    "ts": "2026-12-05T23:41:51+00:00",
+    "store": "R301",
+    "storeName": "Apple Market Mall",
+    "label": "iPhone 18 Pro Max 256GB Glacier",
+    "from": "stock",
+    "to": "out",
+    "quote": "Currently unavailable"
    }
   ],
   "windows": [
@@ -523,6 +532,14 @@
     "start": "2026-11-30T12:12:27+00:00",
     "end": "2026-12-01T02:21:49+00:00",
     "minutes": 849
+   },
+   {
+    "store": "R301",
+    "storeName": "Apple Market Mall",
+    "label": "iPhone 18 Pro Max 256GB Glacier",
+    "start": "2026-12-04T18:09:58+00:00",
+    "end": "2026-12-05T23:41:51+00:00",
+    "minutes": 1771
    }
   ]
  }
