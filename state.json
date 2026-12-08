@@ -1,7 +1,9 @@
 {
- "lastRun": "2026-12-08T02:30:06+00:00",
+ "lastRun": "2026-12-08T13:03:38+00:00",
  "open": {
-  "MJX84VC/A": {}
+  "MJX84VC/A": {
+   "R209": "2026-12-08T13:03:38+00:00"
+  }
  },
  "seen": {
   "MJR54VC/A": {
@@ -235,7 +237,7 @@
   "MJX84VC/A": {
    "R209": {
     "d": "available",
-    "q": "Available Tomorrow"
+    "q": "Available Today"
    },
    "R301": {
     "d": "unavailable",
