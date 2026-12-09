@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:38:24+00:00",
+ "updated": "2026-12-09T00:00:12+00:00",
  "ok": [
   "R209",
   "R301"
@@ -31,16 +31,25 @@
      "quote": "Available Today"
     },
     "R301": {
-     "display": "unavailable",
-     "quote": "Currently unavailable"
+     "display": "available",
+     "quote": "Available Today"
     }
    }
   }
  ],
- "freshAlerts": [],
+ "freshAlerts": [
+  [
+   "iPhone 18 Pro Max",
+   "Glacier",
+   "256GB",
+   "MJX84VC/A",
+   "R301",
+   "Available Today"
+  ]
+ ],
  "lastStock": {
   "R209": "2026-12-08T13:03:38+00:00",
-  "R301": "2026-12-05T23:41:51+00:00"
+  "R301": "2026-12-09T00:00:12+00:00"
  },
  "history": {
   "events": [
@@ -464,6 +473,15 @@
     "storeName": "Apple Chinook Centre",
     "label": "iPhone 18 Pro Max 256GB Glacier",
     "from": "tomorrow",
+    "to": "stock",
+    "quote": "Available Today"
+   },
+   {
+    "ts": "2026-12-09T00:00:12+00:00",
+    "store": "R301",
+    "storeName": "Apple Market Mall",
+    "label": "iPhone 18 Pro Max 256GB Glacier",
+    "from": "out",
     "to": "stock",
     "quote": "Available Today"
    }
