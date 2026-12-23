@@ -845,6 +845,24 @@
    "from": "tomorrow",
    "to": "stock",
    "quote": "Available Today"
+  },
+  {
+   "ts": "2026-12-23T03:04:23+00:00",
+   "store": "R209",
+   "storeName": "Apple Chinook Centre",
+   "label": "iPhone 18 Pro Max 256GB Glacier",
+   "from": "stock",
+   "to": "tomorrow",
+   "quote": "Available Tomorrow"
+  },
+  {
+   "ts": "2026-12-23T03:04:23+00:00",
+   "store": "R301",
+   "storeName": "Apple Market Mall",
+   "label": "iPhone 18 Pro Max 256GB Glacier",
+   "from": "stock",
+   "to": "tomorrow",
+   "quote": "Available Tomorrow"
   }
  ],
  "windows": [
@@ -1199,6 +1217,22 @@
    "start": "2026-12-21T07:12:10+00:00",
    "end": "2026-12-22T03:59:15+00:00",
    "minutes": 1247
+  },
+  {
+   "store": "R209",
+   "storeName": "Apple Chinook Centre",
+   "label": "iPhone 18 Pro Max 256GB Glacier",
+   "start": "2026-12-22T06:43:59+00:00",
+   "end": "2026-12-23T03:04:23+00:00",
+   "minutes": 1220
+  },
+  {
+   "store": "R301",
+   "storeName": "Apple Market Mall",
+   "label": "iPhone 18 Pro Max 256GB Glacier",
+   "start": "2026-12-22T06:43:59+00:00",
+   "end": "2026-12-23T03:04:23+00:00",
+   "minutes": 1220
   }
  ]
 }
